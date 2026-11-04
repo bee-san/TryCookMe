@@ -1,5 +1,7 @@
 # gatsby-starter-strata
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 **This is a starter for Gatsby.js V2.**
 
 **The older V1 version of this starter can be found on the v1 branch**
